@@ -1,0 +1,13 @@
+Random seed: 42
+Validation size: 0.2
+TF-IDF max features: 30000
+N-gram range: (1, 2)
+Minimum document frequency: 2
+Sublinear TF: True
+Maximum iterations: 1000
+Repeated seeds: [42, 123, 2026]
+Python: 3.13.18
+Scikit-learn: 1.6.1
+Imbalanced-learn: 0.14.2
+Pandas: 2.2.3
+NumPy: 2.4.6
